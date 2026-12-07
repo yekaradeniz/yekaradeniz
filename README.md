@@ -16,6 +16,7 @@ I also write the code behind the work. Most of it runs on a schedule and reports
 
 | Project | What it does |
 |---|---|
+| [facelesskit](https://github.com/yekaradeniz/facelesskit-youtube-automation) | YouTube automation for faceless channels. One Short a day and one long video a week from two JSON files: voice, stock footage, word-synced captions, upload. No npm dependencies. |
 | [termsheet](https://github.com/yekaradeniz/termsheet) | Monthly Google Ads search term report. Top 250 terms to a Google Sheet, shared and mailed. One Python file, no dependencies, read-only on Google Ads. |
 | [onceburned](https://github.com/yekaradeniz/onceburned) | Guard hooks for Claude Code. Blocks printed secrets, blanket git adds, force pushes, endless wait loops and unproven "tests pass" claims. |
 | [thekeeper](https://github.com/yekaradeniz/thekeeper) | Agent skills for OKX Global. AvgKeeper buys the spot coins you hold at a loss, on a schedule you set. |
